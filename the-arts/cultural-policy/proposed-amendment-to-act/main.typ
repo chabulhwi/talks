@@ -2,7 +2,7 @@
 
 #let author = "차불휘"
 #set document(
-  title: [아동·청소년의 성보호에 관한 법률 일부개정법률안 초고],
+  title: [아동·청소년의 성보호에 관한 법률 일부개정법률안(대안) 초고],
   author: author,
 )
 #show heading: set block(below: auto)
