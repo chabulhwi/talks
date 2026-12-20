@@ -11,14 +11,6 @@
   justify: true,
   first-line-indent: 1.5em,
 )
-#show quote: set block(
-  width: 100%,
-  fill: luma(230),
-  radius: 6pt,
-  inset: 8pt,
-  spacing: auto,
-)
-#set quote(block: true)
 #set text(
   lang: "ko",
   font: "Noto Sans KR",
